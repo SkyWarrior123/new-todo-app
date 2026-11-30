@@ -1,0 +1,6 @@
+{
+  "name": "Quadra — Daily Priority Matrix",
+  "description": "Sort and prioritize daily tasks simultaneously across Urgent & Important, Important Not Urgent, Urgent Not Important, and Neither quadrants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
